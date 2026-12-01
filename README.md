@@ -82,7 +82,7 @@ python main.py
 
 **Harshan Aiyappa**  
 Senior Full-Stack Engineer  
-[GitHub Profile](https://github.com/Kimosabey)
+[GitHub Profile](https://github.com/harshan-aiyappa)
 
 ---
 
